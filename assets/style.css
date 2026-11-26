@@ -1,0 +1,37 @@
+.aidai-container { padding: 10px; }
+.aidai-container textarea {
+    width: 100%; min-height: 60px;
+    border: 1px solid #ddd; border-radius: 4px;
+    padding: 8px; font-size: 13px; resize: vertical;
+}
+.aidai-container input[type="text"] {
+    width: 100%; padding: 8px;
+    border: 1px solid #ddd; border-radius: 4px;
+    font-size: 13px; margin-bottom: 8px;
+    box-sizing: border-box;
+}
+.aidai-btn {
+    background: #2271b1; color: #fff; border: none;
+    padding: 8px 16px; border-radius: 4px;
+    cursor: pointer; width: 100%; font-size: 13px; margin-top: 5px;
+}
+.aidai-btn:hover { background: #135e96; }
+.aidai-btn:disabled { background: #ccc; cursor: not-allowed; }
+.aidai-result {
+    margin-top: 10px; padding: 10px;
+    border: 1px solid #ddd; border-radius: 4px;
+    background: #f9f9f9; min-height: 80px;
+    font-size: 13px; white-space: pre-wrap;
+    display: none;
+}
+.aidai-tabs { display: flex; gap: 5px; margin-bottom: 8px; }
+.aidai-tab {
+    padding: 5px 10px; border: 1px solid #ddd;
+    border-radius: 4px; cursor: pointer;
+    font-size: 12px; background: #fff;
+}
+.aidai-tab.active {
+    background: #2271b1; color: #fff; border-color: #2271b1;
+}
+.aidai-insert-btn { background: #46b450; }
+.aidai-insert-btn:hover { background: #328b3e; }
